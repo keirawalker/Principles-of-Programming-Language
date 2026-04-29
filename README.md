@@ -7,7 +7,8 @@ Key objectives included refining regular expression–based tokenization rules, 
 
 All development was performed in a Unix/Linux environment with emphasis on system navigation, file manipulation, and reproducible command-line execution. The final deliverables were version-controlled and submitted through a repository-based workflow in accordance with assignment constraints.
 
-** Assignment 2 – C Declarations, Parsing, and Language Semantics Analysis **
+**Assignment 2 – C Declarations, Parsing, and Language Semantics Analysis**
+
 Implemented a C-based parser (cdecl.c) to translate complex C declarations into natural English descriptions, focusing on foundational concepts in language design, including syntax, scoping, binding, data types, and control flow representation.
 
 The project involved reimplementing a canonical declaration-parsing algorithm (ECP p. 88) and extending it through iterative development using multiple Git commits per function to ensure traceable, incremental implementation. The tool was compiled with gcc and used to systematically evaluate and interpret a set of C declarations, including identifying and handling invalid or ill-formed declarations.
